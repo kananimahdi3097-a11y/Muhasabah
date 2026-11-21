@@ -1,0 +1,169 @@
+{
+ "id": "daily-6",
+ "version": 1,
+ "type": "daily",
+ "title": "From the books — set 6",
+ "items": [
+  {
+   "id": "d-nahjalbalagharadi-1898",
+   "ref": "Nahj al-Balāgha · Sayings · Ch. “Prayer without effort is futile as bowless archery” · Hadith 414",
+   "book": "Nahj al-Balāgha",
+   "ar": "وَقَالَ (عليه ‏السلام): الدَّاعِي بِلاَ عَمَلٍ كَالرَّامِي بِلاَ وَتَرٍ.",
+   "en": "Amīr al-mu’minīn, peace be upon him, said: He who prays but does not exert effort is like the one who shoots without a bow-string.",
+   "gu": "અમીરુલ મોઅમિનીન (અ.સ.) એ ફરમાવ્યું: જે દુઆ કરે છે પણ મહેનત (અમલ) નથી કરતો, તે એના જેવો છે જે કમાનની દોરી વગર તીર ચલાવે છે.",
+   "ur": "امیر المومنین علیہ السلام نے فرمایا: جو دعا کرتا ہے مگر کوشش (عمل) نہیں کرتا، وہ اس شخص کی طرح ہے جو کمان کی ڈوری کے بغیر تیر چلاتا ہے۔",
+   "hi": "अमीरुल मोमिनीन (अ.स.) ने फ़रमाया: जो दुआ करता है मगर कोशिश (अमल) नहीं करता, वह उस शख़्स की तरह है जो कमान की डोरी के बिना तीर चलाता है।",
+   "grade": [],
+   "tr": "Sayed Ali Raza",
+   "url": "https://thaqalayn.com/hadith/32/3/337/414",
+   "tafsir": false,
+   "by": "",
+   "topic": "nahj",
+   "note": "Compiled by al-Sharif al-Radi"
+  },
+  {
+   "id": "d-alkhisalsaduq-404",
+   "ref": "Al-Khiṣāl · Part 3: On Three-Numbered Characteristics · Ch. “Three Will be Under the Shade of the God’s Throne on the Resurrection Day” · Hadith 1",
+   "book": "Al-Khiṣāl",
+   "ar": "162 حدثنا أبي رضي الله عنه قال: حدثنا سعد بن عبد الله، عن أحمد بن أبي عبد الله، عن النهيكي، عن علي بن جعفر، عن أخيه موسى بن جعفر عليه السلام قال: ثلاثة يستظلون بظل عرش الله يوم لا ظل إلا ظله: رجل زوج أخاه المسلم، أو أخدمه أو كتم له سرا",
+   "en": "“The following three groups shall be under the Shade of the Honorable the Exalted God’s On the Resurrection Day in which there shall be no shade but God’s Shade: those who marry off their Muslim brother; those who help their Muslim brother and those who safeguard the secrets of their Muslim brother.”",
+   "gu": "આ ત્રણ પ્રકારના લોકો કયામતના દિવસે, જ્યારે અલ્લાહના છાંયડા સિવાય કોઈ છાંયડો નહીં હોય, મહાન અને બુલંદ અલ્લાહના છાંયડા નીચે હશે: જે પોતાના મુસ્લિમ ભાઈના લગ્ન કરાવે; જે પોતાના મુસ્લિમ ભાઈની મદદ કરે; અને જે પોતાના મુસ્લિમ ભાઈના રાઝ સાચવે.",
+   "ur": "یہ تین گروہ قیامت کے دن، جس دن اللہ کے سائے کے سوا کوئی سایہ نہ ہوگا، عزت و جلال والے اللہ کے سائے میں ہوں گے: جو اپنے مسلمان بھائی کی شادی کرائے؛ جو اپنے مسلمان بھائی کی مدد کرے؛ اور جو اپنے مسلمان بھائی کے راز کی حفاظت کرے۔",
+   "hi": "ये तीन गिरोह क़यामत के दिन, जिस दिन अल्लाह के साये के सिवा कोई साया न होगा, इज़्ज़त और बुलंदी वाले अल्लाह के साये में होंगे: जो अपने मुसलमान भाई की शादी कराए; जो अपने मुसलमान भाई की मदद करे; और जो अपने मुसलमान भाई के राज़ की हिफ़ाज़त करे।",
+   "grade": [
+    {
+     "by": "Hadi al-Najafi",
+     "en": "Mu'tabar",
+     "ar": "معتبرة الإسناد",
+     "ref": "Mawsūʿat Aḥādīth Ahl al-Bayt (9/298)"
+    }
+   ],
+   "tr": "Dr. Ali Peiravi",
+   "url": "https://thaqalayn.com/hadith/10/4/125/1",
+   "tafsir": false,
+   "by": "kadhim",
+   "topic": "khisal"
+  },
+  {
+   "id": "d-alkafivolume1kulayni-420",
+   "ref": "Al-Kāfi, Vol. 1 · The Book on Oneness of Allah (God) · Ch. “Allah’s Authorities and Means of Justification of Accountability in People” · Hadith 1",
+   "book": "Al-Kāfi, Vol. 1",
+   "ar": "مُحَمَّدُ بْنُ يَحْيَى عَنْ مُحَمَّدِ بْنِ الْحُسَيْنِ عَنْ أَبِي شُعَيْبٍ الْمَحَامِلِيِّ عَنْ دُرُسْتَ بْنِ أَبِي مَنْصُورٍ عَنْ بُرَيْدِ بْنِ مُعَاوِيَةَ عَنْ أَبِي عَبْدِ الله (عَلَيْهِ السَّلام) قَالَ لَيْسَ لله عَلَى خَلْقِهِ أَنْ يَعْرِفُوا وَلِلْخَلْقِ عَلَى الله أَنْ يُعَرِّفَهُمْ وَلله عَلَى الْخَلْقِ إِذَا عَرَّفَهُمْ أَنْ يَقْبَلُوا.",
+   "en": "“People are not accountable before Allah to know. It is up to Allah to make them know. Once Allah makes them know then people are responsible for accepting (their duties).”",
+   "gu": "ઇમામ જઅફર સાદિક (અ.સ.) એ ફરમાવ્યું: લોકો પોતે (સત્ય) જાણી લે એ માટે અલ્લાહ સામે જવાબદાર નથી; તેમને ઓળખ કરાવવી એ અલ્લાહના જિમ્મે છે. જ્યારે અલ્લાહ તેમને ઓળખ કરાવી દે, ત્યારે લોકો તેને સ્વીકારવા (અને પોતાની ફરજો અદા કરવા) માટે જવાબદાર છે.",
+   "ur": "امام جعفر صادق علیہ السلام نے فرمایا: لوگ (خود سے) جان لینے کے لیے اللہ کے سامنے جواب دہ نہیں؛ انہیں معرفت عطا کرنا اللہ کے ذمے ہے۔ جب اللہ انہیں معرفت عطا کر دے تو لوگ اسے قبول کرنے (اور اپنے فرائض ادا کرنے) کے ذمہ دار ہیں۔",
+   "hi": "इमाम जाफ़र सादिक़ (अ.स.) ने फ़रमाया: लोग (ख़ुद से) जान लेने के लिए अल्लाह के सामने जवाबदेह नहीं; उन्हें पहचान कराना अल्लाह के ज़िम्मे है। जब अल्लाह उन्हें पहचान करा दे, तो लोग उसे क़बूल करने (और अपने फ़र्ज़ अदा करने) के ज़िम्मेदार हैं।",
+   "grade": [
+    {
+     "by": "al-Behbudi",
+     "en": "Sahih",
+     "ar": "صحيح",
+     "ref": "Sahih al-Kafi (1/20)"
+    }
+   ],
+   "tr": "Muhammad Sarwar",
+   "url": "https://thaqalayn.com/hadith/1/3/34/1",
+   "tafsir": false,
+   "by": "",
+   "topic": "tawhid"
+  },
+  {
+   "id": "d-alkafivolume1kulayni-905",
+   "ref": "Al-Kāfi, Vol. 1 · The Book about people with Divine Authority · Ch. “The Issue of Disappearance (of the twelfth Imam (a.s.) from Public Sight” · Hadith 19",
+   "book": "Al-Kāfi, Vol. 1",
+   "ar": "مُحَمَّدُ بْنُ يَحْيَى عَنْ مُحَمَّدِ بْنِ الْحُسَيْنِ عَنِ ابْنِ مَحْبُوبٍ عَنْ إِسْحَاقَ بْنِ عَمَّارٍ قَالَ قَالَ أَبُو عَبْدِ الله (عَلَيْهِ السَّلام) لِلْقَائِمِ غَيْبَتَانِ إِحْدَاهُمَا قَصِيرَةٌ وَالاخْرَى طَوِيلَةٌ الْغَيْبَةُ الاولَى لا يَعْلَمُ بِمَكَانِهِ فِيهَا إِلا خَاصَّةُ شِيعَتِهِ وَالاخْرَى لا يَعْلَمُ بِمَكَانِهِ فِيهَا إِلا خَاصَّةُ مَوَالِيهِ.",
+   "en": "Al-Qa’im ((the one who will rise with Divine Authority) will have two disappearances. One of them will be for a short time and the other for a longer time. No one would know his place during the shorter disappearance except the special persons from his Shi‘a. During his longer disappearance no one will see him except very special persons from his friends.”",
+   "gu": "ઇમામ જઅફર સાદિક (અ.સ.) એ ફરમાવ્યું: અલ-કાઇમ (અ.સ.) (જે ઇલાહી અધિકાર સાથે કયામ કરશે) ની બે ગયબત હશે. એક ટૂંકા સમયની અને બીજી લાંબા સમયની. ટૂંકી ગયબત દરમિયાન તેમના ખાસ શિયાઓ સિવાય કોઈ તેમની જગ્યા નહીં જાણે. લાંબી ગયબત દરમિયાન તેમના ખૂબ ખાસ દોસ્તો સિવાય કોઈ તેમને નહીં જુએ.",
+   "ur": "امام جعفر صادق علیہ السلام نے فرمایا: القائم علیہ السلام (جو الٰہی اختیار کے ساتھ قیام کریں گے) کی دو غیبتیں ہوں گی۔ ایک مختصر مدت کی اور دوسری طویل مدت کی۔ مختصر غیبت میں ان کے خاص شیعوں کے سوا کوئی ان کی جگہ نہیں جانے گا۔ طویل غیبت میں ان کے نہایت خاص دوستوں کے سوا کوئی انہیں نہیں دیکھے گا۔",
+   "hi": "इमाम जाफ़र सादिक़ (अ.स.) ने फ़रमाया: अल-क़ायम (अ.स.) (जो इलाही इख़्तियार के साथ क़याम करेंगे) की दो ग़ैबतें होंगी। एक थोड़े समय की और दूसरी लंबे समय की। छोटी ग़ैबत में उनके ख़ास शियों के सिवा कोई उनकी जगह नहीं जानेगा। लंबी ग़ैबत में उनके बहुत ख़ास दोस्तों के सिवा कोई उन्हें नहीं देखेगा।",
+   "grade": [
+    {
+     "by": "al-Majlisi",
+     "en": "Muwaththaq",
+     "ar": "موثق",
+     "ref": "Mirʾāt al-ʿUqūl fī Sharḥ Akhbār Āl al-Rasūl (4/52)"
+    },
+    {
+     "by": "al-Behbudi",
+     "en": "Sahih",
+     "ar": "صحيح",
+     "ref": "Sahih al-Kafi (1/40)"
+    }
+   ],
+   "tr": "Muhammad Sarwar",
+   "url": "https://thaqalayn.com/hadith/1/4/80/19",
+   "tafsir": false,
+   "by": "",
+   "topic": "imamat"
+  },
+  {
+   "id": "d-alkafivolume5kulayni-205",
+   "ref": "Al-Kāfi, Vol. 5 · The Book of Commerce · Ch. “Promoting The Quest For Sustenance And Work To Make A Living” · Hadith 2",
+   "book": "Al-Kāfi, Vol. 5",
+   "ar": "عَلِيُّ بْنُ إِبْرَاهِيمَ عَنْ أَبِيهِ عَنِ ابْنِ أَبِي عُمَيْرٍ عَنِ الْحَسَنِ بْنِ عَطِيَّةَ عَنْ عُمَرَ بْنِ يَزِيدَ قَالَ قَالَ أَبُو عَبْدِ اللهِ (عَلَيْهِ السَّلام) أَرَأَيْتَ لَوْ أَنَّ رَجُلا دَخَلَ بَيْتَهُ وَأَغْلَقَ بَابَهُ أَكَانَ يَسْقُطُ عَلَيْهِ شَيْ‏ءٌ مِنَ السَّمَاءِ.",
+   "en": "“Abu ‘Abd Allah (a.s.), has said, ‘Do you think the sustenance of a man who stays in his home and closes his door, keeps falling on him from the sky?”’",
+   "gu": "ઇમામ જઅફર સાદિક (અ.સ.) એ ફરમાવ્યું: શું તમે માનો છો કે જે માણસ પોતાના ઘરમાં બેસી રહે અને દરવાજો બંધ કરી દે, તેની રોજી આસમાનથી તેના પર પડતી રહેશે?",
+   "ur": "امام جعفر صادق علیہ السلام نے فرمایا: کیا تم سمجھتے ہو کہ جو شخص اپنے گھر میں بیٹھ جائے اور دروازہ بند کر لے، اس کا رزق آسمان سے اس پر گرتا رہے گا؟",
+   "hi": "इमाम जाफ़र सादिक़ (अ.स.) ने फ़रमाया: क्या तुम समझते हो कि जो शख़्स अपने घर में बैठ जाए और दरवाज़ा बंद कर ले, उसकी रोज़ी आसमान से उस पर गिरती रहेगी?",
+   "grade": [
+    {
+     "by": "al-Majlisi",
+     "en": "Hasan",
+     "ar": "حسن على الظاهر",
+     "ref": "Mirʾāt al-ʿUqūl fī Sharḥ Akhbār Āl al-Rasūl (19/22)"
+    }
+   ],
+   "tr": "Muhammad Sarwar",
+   "url": "https://thaqalayn.com/hadith/1/2/5/2",
+   "tafsir": false,
+   "by": "",
+   "topic": "business"
+  },
+  {
+   "id": "d-alkafivolume2kulayni-1880",
+   "ref": "Al-Kāfi, Vol. 2 · The Book of Supplication · Ch. “Prayer When Leaving One ’s Home” · Hadith 3",
+   "book": "Al-Kāfi, Vol. 2",
+   "ar": "عِدَّةٌ مِنْ أَصْحَابِنَا عَنْ أَحْمَدَ بْنِ مُحَمَّدٍ عَنْ عُثْمَانَ بْنِ عِيسَى عَنْ أَبِي حَمْزَةَ قَالَ اسْتَأْذَنْتُ عَلَى أَبِي جَعْفَرٍ (عَلَيهِ السَّلام) فَخَرَجَ إِلَيَّ وَشَفَتَاهُ تَتَحَرَّكَانِ فَقُلْتُ لَهُ فَقَالَ أَ فَطَنْتَ لِذَلِكَ يَا ثُمَالِيُّ قُلْتُ نَعَمْ جُعِلْتُ فِدَاكَ قَالَ إِنِّي وَالله تَكَلَّمْتُ بِكَلامٍ مَا تَكَلَّمَ بِهِ أَحَدٌ قَطُّ إِلا كَفَاهُ الله مَا أَهَمَّهُ مِنْ أَمْرِ دُنْيَاهُ وَآخِرَتِهِ قَالَ قُلْتُ لَهُ أَخْبِرْنِي بِهِ قَالَ نَعَمْ مَنْ قَالَ حِينَ يَخْرُجُ مِنْ مَنْزِلِهِ بِسْمِ الله حَسْبِيَ الله تَوَكَّلْتُ عَلَى الله اللهمَّ إِنِّي أَسْأَلُكَ خَيْرَ أُمُورِي كُلِّهَا وَأَعُوذُ بِكَ مِنْ خِزْيِ الدُّنْيَا وَعَذَابِ الآخِرَةِ كَفَاهُ الله مَا أَهَمَّهُ مِنْ أَمْرِ دُنْيَاهُ وَآخِرَتِهِ.",
+   "en": "“In the name of Allah, enough for me is Allah, I place my trust in Allah. O Lord, I ask You to grant me all good in my affairs. I seek protection with You against the humiliation in this world and of torment in the next life,” Allah will suffice him in all that is important to him of worldly or of hereafter.’”",
+   "gu": "ઇમામ મોહમ્મદ બાકિર (અ.સ.) એ ફરમાવ્યું: (જે ઘરેથી નીકળતી વખતે આ કહે:) “અલ્લાહના નામથી, મારા માટે અલ્લાહ પૂરતો છે, હું અલ્લાહ પર ભરોસો કરું છું. હે પરવરદિગાર, હું તારી પાસે મારા બધા કામોમાં ભલાઈ માંગું છું, અને દુનિયાની રુસવાઈ અને આખિરતના અઝાબથી તારી પનાહ માંગું છું,” તો અલ્લાહ તેના દુનિયા અને આખિરતના દરેક મહત્વના કામમાં તેના માટે પૂરતો થઈ જશે.",
+   "ur": "امام محمد باقر علیہ السلام نے فرمایا: (جو گھر سے نکلتے وقت یہ کہے:) ”اللہ کے نام سے، میرے لیے اللہ کافی ہے، میں اللہ پر توکل کرتا ہوں۔ اے پروردگار، میں تجھ سے اپنے تمام کاموں میں بھلائی مانگتا ہوں، اور دنیا کی رسوائی اور آخرت کے عذاب سے تیری پناہ چاہتا ہوں“، تو اللہ اس کے دنیا اور آخرت کے ہر اہم کام میں اس کے لیے کافی ہو جائے گا۔",
+   "hi": "इमाम मुहम्मद बाक़िर (अ.स.) ने फ़रमाया: (जो घर से निकलते समय यह कहे:) “अल्लाह के नाम से, मेरे लिए अल्लाह काफ़ी है, मैं अल्लाह पर भरोसा करता हूँ। ऐ परवरदिगार, मैं तुझसे अपने सभी कामों में भलाई माँगता हूँ, और दुनिया की रुसवाई और आख़िरत के अज़ाब से तेरी पनाह चाहता हूँ,” तो अल्लाह उसके दुनिया और आख़िरत के हर अहम काम में उसके लिए काफ़ी हो जाएगा।",
+   "grade": [
+    {
+     "by": "al-Majlisi",
+     "en": "Muwaththaq",
+     "ar": "موثق",
+     "ref": "Mirʾāt al-ʿUqūl fī Sharḥ Akhbār Āl al-Rasūl (12/323)"
+    }
+   ],
+   "tr": "Muhammad Sarwar",
+   "url": "https://thaqalayn.com/hadith/1/2/50/3",
+   "tafsir": false,
+   "by": "",
+   "topic": "dua"
+  },
+  {
+   "id": "d-mujamalahadithalmutabaramuhsini-524",
+   "ref": "Muʿjam al-Aḥādīth al-Muʿtabara · The Book of the Glorious Quran · Ch. “Reciting the Qur’an Everday and its Reward; The Status of the Umm al-Kitab ‘Mother of the Book’, Three Verses, Surat al-Tawhid; The Different Categories of Reciters; Reciting Verses By Night” · Hadith 2",
+   "book": "Muʿjam al-Aḥādīth al-Muʿtabara",
+   "ar": "[1552/2] التهذيب: محمد بن أحمد بن يحيى عن معاوية بن الحكيم عن معمر بن خلاد عن الرضا عليه السلام: قال سمعته يقول: ينبغي للرجل إذا أصبح ان يقرأ بعد التعقيب خمسين آية",
+   "en": "It is incumbent on a man when he wakes up (in the morning) that he recite after the Taʿqīb (post dawn-prayer supplications) fifty verses",
+   "gu": "ઇમામ અલી રઝા (અ.સ.) એ ફરમાવ્યું: માણસે જોઈએ કે સવારે ઊઠે ત્યારે તઅકીબ (ફજરની નમાઝ પછીની દુઆઓ) પછી કુરાનની પચાસ આયતો પઢે.",
+   "ur": "امام علی رضا علیہ السلام نے فرمایا: آدمی کو چاہیے کہ جب صبح کرے تو تعقیب (نماز فجر کے بعد کی دعاؤں) کے بعد قرآن کی پچاس آیتیں پڑھے۔",
+   "hi": "इमाम अली रज़ा (अ.स.) ने फ़रमाया: आदमी को चाहिए कि जब सुबह उठे तो ताक़ीब (फ़ज्र की नमाज़ के बाद की दुआओं) के बाद क़ुरआन की पचास आयतें पढ़े।",
+   "grade": [
+    {
+     "by": "Asif al-Mohseni",
+     "en": "Mu'tabar",
+     "ar": "معتبر",
+     "ref": "Muʿjam al-Aḥādīth al-Muʿtabara"
+    }
+   ],
+   "tr": "Ammaar Muslim",
+   "url": "https://thaqalayn.com/hadith/9/5/5/2",
+   "tafsir": false,
+   "by": "",
+   "topic": "quran"
+  }
+ ]
+}
