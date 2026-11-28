@@ -415,6 +415,22 @@
    "file": "content/tips-6.json",
    "type": "tips",
    "count": 7
+  },
+  {
+   "id": "daily-7",
+   "version": 1,
+   "title": "From the books — set 7",
+   "file": "content/daily-7.json",
+   "type": "daily",
+   "count": 7
+  },
+  {
+   "id": "tips-7",
+   "version": 1,
+   "title": "Tip of the day — set 7",
+   "file": "content/tips-7.json",
+   "type": "tips",
+   "count": 7
   }
  ]
 }
