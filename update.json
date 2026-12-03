@@ -1,10 +1,10 @@
 {
-  "versionCode": 24,
-  "versionName": "4.1",
+  "versionCode": 25,
+  "versionName": "4.2",
   "apk_full": "apk/Muhasabah.apk",
-  "sha256_full": "e72490eb6cecea3659a9ef3056e5062ee394ae9141c99f0c8cfd07a756511e52",
+  "sha256_full": "b1d95a4f7c5b278251c08cd4cef47a7d48d85f4b6e05828f454b0bbdf4db478c",
   "apk_lite": "apk/Muhasabah_lite.apk",
-  "sha256_lite": "a1bc7b330b110dc1d2242e1ab41dcfbc5ce1de56f59c9a5bbbdb6b5804869764",
-  "notes_en": "Facebook now works like Instagram: hard 40-minute daily limit, reels limit locks the whole app for the day, and Facebook is in the Night shield. Screen guard is much more precise: two separate models must agree (one sees a woman's face/body, the other rates the scene as sexy/porn) before anything except plain nudity is blocked — so men, family photos and objects aren't blocked. It now zooms in on women in thumbnails, YouTube results and wide dance shots to catch Bollywood hot songs, and words on screen like 'hot song' make it stricter. Explicit searches or titles in YouTube, Instagram and Facebook (e.g. 'hot song', 'item song', 'kissing scene', 'sexy') lock that app for 30 minutes.",
-  "notes_gu": "Facebook હવે Instagram જેવું: રોજ 40 મિનિટની કડક મર્યાદા, રીલ મર્યાદા પૂરી થાય તો આખો દિવસ લૉક, અને રાત્રિ શીલ્ડમાં. સ્ક્રીન ગાર્ડ વધુ ચોક્કસ: બે અલગ મોડેલ સહમત થાય તો જ બ્લૉક — પુરુષ, પરિવારના ફોટા અને વસ્તુઓ બ્લૉક નહીં. થંબનેલ, YouTube પરિણામો અને ડાન્સમાં સ્ત્રી પર ઝૂમ કરીને બોલિવૂડ હોટ સોંગ પકડે છે. YouTube, Instagram, Facebookમાં 'hot song', 'item song', 'kissing scene' જેવી શોધ કે ટાઇટલ પર ઍપ 30 મિનિટ લૉક."
+  "sha256_lite": "399394b5117d229f91fc242664b8fceedde3c6732b6832abb8d663691180376b",
+  "notes_en": "Fajr on time: after sunrise the app no longer asks you to do it later — the card shows the time has ended and its reminders stop for the day. Screen guard: videos are now checked in squares (twice the detail for people in a 16:9 video), anything playing — a video autoplaying in the YouTube feed, the mini player, picture-in-picture — is found and checked every second, and a hot song is caught when it keeps showing over a few seconds even if no single frame is clear. Fewer wrong blocks: both models must agree for every rule (also nudity and porn), single words like 'sexy' in comments no longer lock an app (only clear phrases like 'item song' in titles; typed searches still do), and the guard skips plain screens faster. New: Settings → Guard report (numbers only, no pictures) to send when something slips through or is blocked wrongly.",
+  "notes_gu": "ફજર સમયસર: સૂર્યોદય પછી ઍપ હવે પછીથી કરવાનું નહીં કહે — કાર્ડમાં સમય પૂરો બતાવે છે અને તે દિવસના રિમાઇન્ડર બંધ. સ્ક્રીન ગાર્ડ: વીડિયો હવે ટુકડાઓમાં તપાસાય છે (16:9 વીડિયોમાં લોકો બમણી ચોખ્ખાઈથી), ચાલતું કંઈ પણ — YouTube ફીડમાં ઑટો-પ્લે, મિની પ્લેયર, પિક્ચર-ઇન-પિક્ચર — દર સેકન્ડે તપાસાય છે, અને થોડી સેકન્ડ સતત દેખાતું હોટ સોંગ પકડાય છે. ઓછા ખોટા બ્લૉક: દરેક નિયમમાં બંને મોડેલ સહમત થવા જોઈએ, કૉમેન્ટમાં 'sexy' જેવો એક શબ્દ હવે ઍપ લૉક નથી કરતો (ફક્ત ટાઇટલમાં 'item song' જેવા સ્પષ્ટ શબ્દો; ટાઇપ કરેલી શોધ હજી લૉક કરે છે). નવું: સેટિંગ્સ → ગાર્ડ રિપોર્ટ (ફક્ત આંકડા, ફોટો નહીં)."
 }
