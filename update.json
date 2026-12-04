@@ -1,10 +1,10 @@
 {
-  "versionCode": 25,
-  "versionName": "4.2",
+  "versionCode": 26,
+  "versionName": "4.3",
   "apk_full": "apk/Muhasabah.apk",
-  "sha256_full": "b1d95a4f7c5b278251c08cd4cef47a7d48d85f4b6e05828f454b0bbdf4db478c",
+  "sha256_full": "9c543fe2763b50c4d39c89ca92a5f1106d55f5b04c28de53a165c5001c5f0e8a",
   "apk_lite": "apk/Muhasabah_lite.apk",
-  "sha256_lite": "399394b5117d229f91fc242664b8fceedde3c6732b6832abb8d663691180376b",
-  "notes_en": "Fajr on time: after sunrise the app no longer asks you to do it later — the card shows the time has ended and its reminders stop for the day. Screen guard: videos are now checked in squares (twice the detail for people in a 16:9 video), anything playing — a video autoplaying in the YouTube feed, the mini player, picture-in-picture — is found and checked every second, and a hot song is caught when it keeps showing over a few seconds even if no single frame is clear. Fewer wrong blocks: both models must agree for every rule (also nudity and porn), single words like 'sexy' in comments no longer lock an app (only clear phrases like 'item song' in titles; typed searches still do), and the guard skips plain screens faster. New: Settings → Guard report (numbers only, no pictures) to send when something slips through or is blocked wrongly.",
-  "notes_gu": "ફજર સમયસર: સૂર્યોદય પછી ઍપ હવે પછીથી કરવાનું નહીં કહે — કાર્ડમાં સમય પૂરો બતાવે છે અને તે દિવસના રિમાઇન્ડર બંધ. સ્ક્રીન ગાર્ડ: વીડિયો હવે ટુકડાઓમાં તપાસાય છે (16:9 વીડિયોમાં લોકો બમણી ચોખ્ખાઈથી), ચાલતું કંઈ પણ — YouTube ફીડમાં ઑટો-પ્લે, મિની પ્લેયર, પિક્ચર-ઇન-પિક્ચર — દર સેકન્ડે તપાસાય છે, અને થોડી સેકન્ડ સતત દેખાતું હોટ સોંગ પકડાય છે. ઓછા ખોટા બ્લૉક: દરેક નિયમમાં બંને મોડેલ સહમત થવા જોઈએ, કૉમેન્ટમાં 'sexy' જેવો એક શબ્દ હવે ઍપ લૉક નથી કરતો (ફક્ત ટાઇટલમાં 'item song' જેવા સ્પષ્ટ શબ્દો; ટાઇપ કરેલી શોધ હજી લૉક કરે છે). નવું: સેટિંગ્સ → ગાર્ડ રિપોર્ટ (ફક્ત આંકડા, ફોટો નહીં)."
+  "sha256_lite": "1a7683b8388c74151df3657a832b8b3f1b9af237d8c551ea5c03d3c90d0418f2",
+  "notes_en": "Screen guard now protects only from na-mahram women. A block needs a woman: a woman's face with her own body under it (or a clearly female body) — men, children, food, animals and things are never judged. This stops the random blocks (food videos, animals, objects, long-haired men). Each part of the screen is judged on its own, and each woman found is looked at again as a whole body, so item songs and stage performances are still caught. Tested on 1000 everyday photos (food, animals, objects, people): no wrong blocks at Very strict.",
+  "notes_gu": "સ્ક્રીન ગાર્ડ હવે ફક્ત ના-મહરમ સ્ત્રીઓથી બચાવે છે. બ્લૉક માટે સ્ત્રી જરૂરી છે: સ્ત્રીનો ચહેરો અને તેની નીચે તેનું જ શરીર (અથવા સ્પષ્ટ સ્ત્રી શરીર) — પુરુષ, બાળકો, ખાવાનું, પ્રાણી કે વસ્તુઓ ક્યારેય નહીં. આથી ખાવાના વીડિયો, પ્રાણી, વસ્તુઓ પરના ખોટા બ્લૉક બંધ. આઇટમ સોંગ અને સ્ટેજ પરફોર્મન્સ હજી પકડાય છે. 1000 સામાન્ય ફોટા પર ચકાસ્યું: ખૂબ કડક લેવલમાં એક પણ ખોટો બ્લૉક નહીં."
 }
